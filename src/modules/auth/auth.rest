@@ -1,0 +1,42 @@
+POST http://127.0.0.1:3000/auth/register
+Content-Type: application/json
+
+{
+<<<<<<< HEAD
+    "name": "Francisco",
+    "email": "fran@gmail.com",
+    "password": "1234567"
+}
+
+### Login sin conexion a BDD
+=======
+    "name": "Doménica",
+    "email": "dom@gmail.com",
+    "password": "123456"
+}
+
+### login sin conexion a BDD
+>>>>>>> e0c9e510cf0d7a407d4446f49eed957b6c4b6082
+POST http://127.0.0.1:3000/auth/login
+Content-Type: application/json
+
+{
+<<<<<<< HEAD
+    "name": "prueba2",
+    "email": "rp2@hm.com",
+    "password": "1234567"
+}   
+
+### Usuario
+GET http://127.0.0.1:3000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.
+=======
+    "name": "Doménicae",
+    "email": "dome@gmail.com",
+    "password": "1234567" 
+}
+
+### users
+GET http://127.0.0.1:3000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJl
+>>>>>>> e0c9e510cf0d7a407d4446f49eed957b6c4b6082
